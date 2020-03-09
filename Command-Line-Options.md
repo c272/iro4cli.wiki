@@ -2,7 +2,7 @@ Below are all the possible command line options in Iro4CLI. These must be entere
 
 | Short Name  | Long Name | Description |
 | ----------- | -------------- | ----------- |
-| `-t`  | `--textmate` | Generates a `.tmLanguage` file in the same directory that the program is run. |
+| `-t`  | `--textmate`       | Generates a `.tmLanguage` file in the same directory that the program is run. |
 | `-v`  | `--vscode` | Generates a Visual Studio Code extension in a subfolder of the directory that the program is run in. |
 | `-e` | `--atomext` | Generates an Atom extension using a CoffeeScript Textmate grammar in a subfolder of the directory that the program is run in. |
 | `-a` | `--atom` | Generates a CSON Textmate file, compatible with Atom packages. |
