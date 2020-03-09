@@ -1,7 +1,7 @@
 Below are all the possible command line options in Iro4CLI. These must be entered **after** the file path to a grammar which is always the first argument supplied to the program.
 
 | Short Name  | Long Name | Description |
-| ----------- | --------- | ----------- |
+| ----------- | -------------- | ----------- |
 | `-t`  | `--textmate` | Generates a `.tmLanguage` file in the same directory that the program is run. |
 | `-v`  | `--vscode` | Generates a Visual Studio Code extension in a subfolder of the directory that the program is run in. |
 | `-e` | `--atomext` | Generates an Atom extension using a CoffeeScript Textmate grammar in a subfolder of the directory that the program is run in. |
