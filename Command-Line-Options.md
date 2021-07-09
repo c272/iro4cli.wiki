@@ -11,3 +11,4 @@ Below are all the possible command line options in Iro4CLI. These must be entere
 | `-r` | `--rouge` | Generates a Rouge grammar file in the same directory that the program is run. |
 | `-s` | `--sublime` | Generates a Sublime grammar extension, which can be loaded in the Sublime text editor. |
 | `-x` | `--css` | Generates a CSS file containing all the styles defined in the Iro grammar. |
+| N/A | `--version` | Displays version information for the current build of Iro4CLI. |
