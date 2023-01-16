@@ -1,4 +1,4 @@
-Below are all the possible command line options in Iro4CLI. These must be entered **after** the file path to a grammar which is always the first argument supplied to the program.
+Below are all the possible command line options in `iro4cli`. These must be entered **after** the file path to a grammar which is always the first argument supplied to the program.
 
 | Short Name  | Long Name | Description |
 | ----------- | -------------- | ----------- |
